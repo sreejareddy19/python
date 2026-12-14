@@ -85,4 +85,16 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/sreejareddy19/python/tree/master/0036-valid-sudoku) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/sreejareddy19/python/tree/master/0002-add-two-numbers) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/sreejareddy19/python/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/sreejareddy19/python/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
